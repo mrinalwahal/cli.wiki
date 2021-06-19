@@ -1,0 +1,1 @@
+Explain enum tables usage
