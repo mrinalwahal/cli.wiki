@@ -57,3 +57,13 @@ This will clone the Nhost compatible template for NuxtJs framework in the `web/`
 Projects are the central point of the Nhost CLI. Entire utility only revolves around performing operations either directly on your projects or the environments they are contained in.
 
 You can create blank local projects from scratch, or create projects directly on [Nhost console](https://console.nhost.io), both directly from the CLI or by manually visting the console in your browser, and then link them your local environments.
+
+## Debugging
+
+If you wish to trace the output and check debug logs for any command, use the global flag `--debug` or `-d`
+
+Example:
+
+    nhost dev -d
+
+This will print the debug logs along with the standard information, warning and error logs while the `dev` command is under execution.
