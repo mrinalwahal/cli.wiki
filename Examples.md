@@ -1,1 +1,0 @@
-write example TODO app development pipeline
