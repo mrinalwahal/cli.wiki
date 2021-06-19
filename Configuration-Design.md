@@ -4,7 +4,7 @@ This configuration is only meant to be used by your local development environmen
 
 This configuration is freshly generated for every Nhost project you initialize in your system and contains fundamental network and host settings for your local Nhost conatiners/services, like port numbers and container images to be used for your Nhost specific services.
 
-For example, if you postgres port 5432 is already busy, then you can change this port from `config.yaml` file for that specific project, and subequently `nhost` or `nhost dev` command will automatically run your postgres container on the new port number, and connect other Nhost services for that project too with postgres launched on new port automatically.
+For example, if your postgres port 5432 is already busy, then you can change this port from `config.yaml` file for that specific project, and subequently `nhost` or `nhost dev` command will automatically run your postgres container on the new port number, and connect other Nhost services for that project too with postgres launched on new port automatically.
 
 It's format is designed in a human (read: developer) readable YAML format, much alike docker-compose, so that developers can easily figure their way around the configuration should they need to modify some basic/fundamental settings for their local environments.
 
