@@ -1,4 +1,4 @@
-write example TODO app development pipeline
+write example TODO app development pipeline using Nuxtjs
 
 explain all features, including adding auth providers
 
