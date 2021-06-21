@@ -1,14 +1,59 @@
-This utility was designed on interface principles laid out in [clig.dev](https://clig.dev/).
+The inspirational doctrine for this command line interface was  [clig.dev](https://clig.dev/).
 
-`explain principles`
+# Philosophy
 
-Nhost's CLI is built on a structure of commands, arguments & flags.
+## 1. Intuitive & Guess-able
 
-**Commands** represent actions, **Args** are things and **Flags** are inputs for those actions.
+Commonly used commands and flags must be consistent.
+Not just in their names and shorthands, but also in their behaviour.
 
-## Suggestions on unknown commands
+Be obvious, not clever.
 
-CLI will print automatic suggestions when "unknown command" errors happen. This allows the CLI to behave similarly to the `git` command when a typo happens. For example:
+
+# Fundamental Principles
+
+## 1. KISS (Keep It Short and Simple)
+
+## 1. Ease of Use
+
+Don't compromise ease of use for consistency and existing conventions.
+
+## 1. Robust `--help` flag
+
+## 1. Sophisticated Debugging
+
+If you wish to trace the output and check debug logs for any command, use the global flag `--debug` or `-d`
+
+Example:
+
+    nhost dev -d
+
+This will print the debug logs along with the standard information, warning and error logs while the `dev` command is under execution.
+
+## 1. Unambigous Outputs
+
+Be blunt. Not rude.
+
+Don't leave the user handing just because the command has hanged. Give them continuous updates of what is happening,
+or where has the command hanged. Don't leave the user in the dark.
+
+## 1. Human Readable Errors
+
+## 1. Auto-generate Command Documentation
+
+## 1. Advise Next Steps
+
+## 1. Prompt After Incomplete Inputs
+
+## 1. Easy Exit & Cleanup
+
+## 1. Flags, Not Args
+
+This principle majorly relieves the user from remembering the order in which arguments have to be passed, and makes it flexible to activate/deactive custom inputs by ommitting then through flags.
+
+## 1. Suggestions on Unknown Inputs
+
+CLI will print automatic suggestions when "unknown command" errors take place. This allows the CLI to behave similarly to the `git` command when a typo occurs. For example:
 
 ```
 $ nhost vresion
@@ -21,6 +66,13 @@ Run 'nhost --help' for usage.
 ```
 
 Suggestions are automatic based on every subcommand registered and use an implementation of [Levenshtein distance](http://en.wikipedia.org/wiki/Levenshtein_distance). Every registered command that matches a minimum distance of 2 (ignoring case) will be displayed as a suggestion.
+
+
+# Salient Concepts
+
+Nhost's CLI is built on a structure of commands, arguments & flags.
+
+**Commands** represent actions, **Args** are things and **Flags** are inputs for those actions.
 
 ## All-powerful `nhost` command
 
@@ -58,12 +110,13 @@ Projects are the central point of the Nhost CLI. Entire utility only revolves ar
 
 You can create blank local projects from scratch, or create projects directly on [Nhost console](https://console.nhost.io), both directly from the CLI or by manually visting the console in your browser, and then link them your local environments.
 
-## Debugging
+## Level Based Logging
 
-If you wish to trace the output and check debug logs for any command, use the global flag `--debug` or `-d`
+## Live Reloading for API
 
-Example:
+It's obvious that users would need to reload their containers upon changing data. This isn't something we need to brainstorm about.
 
-    nhost dev -d
+Don't necessarily surprise people.
 
-This will print the debug logs along with the standard information, warning and error logs while the `dev` command is under execution.
+
+## Direct Upgrade from CLI
