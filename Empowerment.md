@@ -1,12 +1,16 @@
 It is no hidden truth that the sheer clutter, not complexity, of backend engineering can get genuinely disempowering to a good number of us programmers out there. It is intended not in a spirit of insult, rather that of efficiency and productivity.
 
-When I began my full stack development journey nearly 2 years ago, I couldn't stop but wonder, given the straightforwadness and yet the size of clutter that exists in backend or cloud engineering, why didn't someone simply automate the entire database, authentication and storage backends, leaving us homo sapiens just to design the frontend and pay more focus in selling our products rather than updating endpoints, saving file URIs and validating transactions.
+When I began my full stack development journey nearly 2 years ago, I couldn't stop but wonder, given the straightforwardness and yet the size of clutter that exists in backend or cloud engineering, why didn't someone simply automate the entire database, authentication and storage backends, leaving us homo sapiens just to design the frontend and pay more focus in selling our products rather than updating endpoints, saving file URIs and validating transactions.
 
 Turns out, not just someone, but lot of them did. Firebase is the most popular name on that front. But.. it was paid.
 
 One of the fundamental salient concepts behind the existence of Nhost is not just blunt automation, but also empowerment through automation.
 
 # Inetrface Design
+
+From `v1.0.0` onward, the Nhost CLI introduced multiple design features aimed only at decluttering local development with the Nhost stack. This involved capabilities as simple as cloning Nhost compatible pre-configured front-end templates, as well as the all-powerful single `nhost` command.
+
+For an in-depth understanding of the design philosophy curated and adopted for the Nhost CLI, [check this out](https://github.com/mrinalwahal/cli/wiki/Design-Philosophy.md).
 
 # The No-Code Revolution
 
@@ -34,7 +38,7 @@ But simply the task of installing, arranging and getting local environments comp
 
 It is with this philosophy in mind, the Nhost CLI is designed with.
 
-This friction is reduced by adhering to design strategies and principles laid out in detail over [here](/Design-Principles.md).
+This friction is reduced by adhering to design strategies and principles laid out in detail over [here](https://github.com/mrinalwahal/cli/wiki/Design-Philosophy.md).
 
 # Sharing Nhost Environments
 
@@ -99,6 +103,6 @@ Since this is about empowerment, the `support` command not only contains hardcod
 
     Example: Once you have pushed your incorrectly linked local environment, from last example, to production - it would most definitely break your production environment for the incorrectly linked remote project. And this action becomes irreversible.
 
-1. Don't overwhelm developers with complex errors. Code produced errors for machines, not humans. Nhost CLI keeps is easy by only logging code induced errors with `--debug` flag, and additionally logs a custom human readable error hard-coded inside the CLI for every failure.
+1. Don't overwhelm developers with complex errors. Code produced errors are for machines, not humans. Nhost CLI keeps is easy by only logging code induced errors with `--debug` flag, and additionally logs a custom human readable error hard-coded inside the CLI for every failure.
 
     Example: Failing to delete a path with `nhost reset` will only log the output containing default `no such path exists` error if `--debug` flag is enabled, along with the otherwise default human readable error `Failed to delete path XYZ`.
