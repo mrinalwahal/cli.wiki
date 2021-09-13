@@ -1,1 +1,5 @@
-explain the use of API container and live reloading
+explain new nhost functions
+
+usage
+
+dependencies and requirements
