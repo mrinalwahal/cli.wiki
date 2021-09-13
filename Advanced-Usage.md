@@ -1,5 +1,10 @@
 Explain enum tables usage
 
+## Seeds Behaviour
+
+explain seeds being applied on first time.
+explain seeds being applied on first time in case of new branch after git checkout
+
 ### Git Ops
 explain git checkout behaviour
 explain git pull behaviour
